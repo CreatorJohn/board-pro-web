@@ -1,0 +1,13 @@
+{
+  "name": "board-pro",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "bun --cwd packages/web dev",
+    "dev:server": "bun --cwd packages/server dev",
+    "build:web": "bun --cwd packages/web build",
+    "lint:web": "bun --cwd packages/web lint"
+  }
+}
